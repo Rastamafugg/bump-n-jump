@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bump 'n' Jump CoCo 3 project</title>
+  <link rel="stylesheet" href="shared/css/wiki.css">
+</head>
+<body>
+<main class="wiki-main">
+  <h1>Bump 'n' Jump for the CoCo 3</h1>
+  <p>This project is an initial scaffold for a native 6809 conversion of Data East USA's 1982 arcade game to a CoCo 3 with 512 KiB RAM and a GMC SN76489 cartridge. Arcade reference fidelity and CoCo screen adaptation are tracked separately.</p>
+
+  <h2>Verified arcade hardware</h2>
+  <table>
+    <thead><tr><th>Subsystem</th><th>MAME 0.220 metadata</th></tr></thead>
+    <tbody>
+      <tr><td>Driver and source</td><td>bnj, clone of brubber, btime.cpp</td></tr>
+      <tr><td>Main CPU</td><td>DECO C10707 at 750 kHz; three program ROMs from $A000-$FFFF, 24 KiB total</td></tr>
+      <tr><td>Audio CPU</td><td>MOS Technology M6502 at 500 kHz; 4 KiB program ROM at $E000</td></tr>
+      <tr><td>Sound</td><td>Two AY-3-8910A PSGs at 1.5 MHz plus discrete sound, mono output</td></tr>
+      <tr><td>Display</td><td>256×240 raster, rotated 270 degrees to portrait 240×256, 57.444853 Hz</td></tr>
+      <tr><td>Graphics</td><td>gfx1: 24 KiB; gfx2: 8 KiB</td></tr>
+    </tbody>
+  </table>
+
+  <p>The installed MAME 0.220 archive at ~/mame/roms/bnj.zip verifies as the best available set because pb-4.2d.bin is a known no-dump ROM. Commercial ROM bytes are not retained in this repository.</p>
+
+  <h2>Project links</h2>
+  <ul>
+    <li><a href="lessons.html">Reusable CoCo 3 and GMC lessons</a></li>
+    <li><a href="release/reference/index.html">6809 instruction reference</a></li>
+    <li><a href="../README.md">Repository README</a></li>
+  </ul>
+</main>
+</body>
+</html>
